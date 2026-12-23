@@ -1,0 +1,6 @@
+{
+  "name": "LegalEase AI",
+  "description": "AI-powered legal document analysis, risk detection, grounded Q&A, comparison, and English-Telugu translation platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
